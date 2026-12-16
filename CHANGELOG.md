@@ -2,6 +2,66 @@
 
 <!-- version list -->
 
+## v0.3.1 (2026-12-16)
+
+### Build System
+
+- **deps**: Bump aiohttp from 3.14.3 to 3.14.4
+  ([`537ebd7`](https://github.com/koqjp/koq-player/commit/537ebd78fafeff3fd14da7fce249b2a2f8edf350))
+
+- **deps**: Bump certifi from 2026.7.22 to 2026.10.18
+  ([`e77e754`](https://github.com/koqjp/koq-player/commit/e77e7546d85f770d82f695756a89cae32ef66b57))
+
+- **deps**: Bump gitpython from 3.1.59 to 3.2.1
+  ([`d2c64ea`](https://github.com/koqjp/koq-player/commit/d2c64ea70c03a01c7eaaf73234cff64c8f3c4dbf))
+
+- **deps**: Bump loguru from 0.7.3 to 0.8.0
+  ([`d96954c`](https://github.com/koqjp/koq-player/commit/d96954cddc69fae84c13906abfadb6f2289e87cd))
+
+- **deps**: Bump multidict from 6.7.1 to 6.9.1
+  ([`ff2a25e`](https://github.com/koqjp/koq-player/commit/ff2a25eadc85fbd78be3a712af8003fe2d6cc1be))
+
+- **deps**: Bump urllib3 from 2.7.0 to 2.8.0
+  ([`2ea69f7`](https://github.com/koqjp/koq-player/commit/2ea69f7a1ac20b2907ba4aab1b8b909c03df92f1))
+
+- **deps**: Bump yt-dlp from 2026.8.19 to 2026.12.12
+  ([`026be3d`](https://github.com/koqjp/koq-player/commit/026be3db5c1b2ec46cca79286ec0f903585f5a8d))
+
+- **deps-dev**: Bump pytest from 9.1.1 to 9.2.0
+  ([`10966c1`](https://github.com/koqjp/koq-player/commit/10966c12a4afbedbacd6ce534a44a760d770e680))
+
+- **deps-dev**: Bump pytest-asyncio from 1.4.0 to 1.5.0
+  ([`76f6292`](https://github.com/koqjp/koq-player/commit/76f62922e91b7eb5305749441080d008231f5d99))
+
+- **deps-dev**: Bump python-semantic-release from 10.6.1 to 10.7.0
+  ([`1ded31e`](https://github.com/koqjp/koq-player/commit/1ded31ef716cac9d98260039c0fc495170f2edc8))
+
+- **deps-dev**: Bump ruff from 0.16.5 to 0.17.0
+  ([`1f3cbc5`](https://github.com/koqjp/koq-player/commit/1f3cbc5941b20de3cb975f21e43a28533933aa84))
+
+### Chores
+
+- Bump docker publish workflow actions to Node 24 versions
+  ([`5a185d1`](https://github.com/koqjp/koq-player/commit/5a185d12ecfd61e41de5658e68eee77e6f364c59))
+
+- Bump release workflow actions to Node 24 versions
+  ([`c2bce0c`](https://github.com/koqjp/koq-player/commit/c2bce0ca17755f65c1bfbe39ef0671f083da7d51))
+
+- Group dependabot updates and release patch on build commits
+  ([`5c9821f`](https://github.com/koqjp/koq-player/commit/5c9821f0742aee9eee4957d997a88bdc8026251b))
+
+- Raise dependabot open PR limit to 5
+  ([`9883470`](https://github.com/koqjp/koq-player/commit/988347057a5805e98137d51a548189f960b0b61f))
+
+### Continuous Integration
+
+- Pin Python 3.13 to match Docker image
+  ([`02f8bb8`](https://github.com/koqjp/koq-player/commit/02f8bb85d3ac65f238a3fdc81bef009d889d4dc3))
+
+- Use .python-version in release workflow
+  ([`84a9d88`](https://github.com/koqjp/koq-player/commit/84a9d88c852e9930a9eafd67b544e5b3fb568136))
+
+
 ## v0.3.0 (2026-10-10)
 
 ### Bug Fixes
