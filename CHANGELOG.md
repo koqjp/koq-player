@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v0.3.2 (2026-12-16)
+
+### Build System
+
+- **deps**: Bump the deps group with 2 updates
+  ([`9984745`](https://github.com/koqjp/koq-player/commit/998474585624ba17d9a8d69c8ffc591dc7075c17))
+
+
 ## v0.3.1 (2026-12-16)
 
 ### Build System
