@@ -46,5 +46,7 @@ jobs:
           platforms: ${{ matrix.platform }}
           labels: ${{ steps.meta.outputs.labels }}
           tags: ${{ steps.meta.outputs.tags }}
-          cache-from: type=gha,scope=platform-${{ env.PLATFORM_PAIR }}
-          cache-to: type=gha,mode=max,scope=platform-${{ env.PLATFORM_PAIR }}
+          # Registry cache: GHA cache is scoped per ref, so each release tag
+          # could never read the previous tag's cache.
+          cache-from: type=registry,ref=${{ vars.REGISTRY_IMAGE }}:buildcache
+          cache-to: type=registry,ref=${{ vars.REGISTRY_IMAGE }}:buildcache,mode=max
