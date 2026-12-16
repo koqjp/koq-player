@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v0.3.3 (2026-12-16)
+
+### Build System
+
+- Speed up Docker build and fix runtime setup
+  ([`13cf215`](https://github.com/koqjp/koq-player/commit/13cf215e7776e906a55b82ba7a41ce079e7a61de))
+
+
 ## v0.3.2 (2026-12-16)
 
 ### Build System
